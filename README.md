@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/lucky_lynx_2715), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-20 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-06-26 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-06-26 |
 
