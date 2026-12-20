@@ -1,0 +1,18 @@
+# The Ones Who Carry Us
+
+*Every quarter, a few names hold up the whole line. Name them.*
+
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_carry_us)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-20 |
+| Accepted | on the 4th submission |
+| Time | 4 min |
+| Hints | none |
+| Query complexity | O(n log n), optimal |
+| Concepts | Grouping, Group Filtering, Inner Joins, Query Basics, Sums & Averages, Filtering |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
