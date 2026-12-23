@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/lucky_lynx_2715), committe
 | [The Ones Who Carry Us](./practice/sql/the-ones-who-carry-us) | SQL | Hard | 2026-12-20 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-20 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-06-26 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-06-26 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-06-26 |
 
 <!-- datadriven:index:end -->
 
